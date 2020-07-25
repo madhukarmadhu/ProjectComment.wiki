@@ -1,0 +1,5 @@
+Welcome to the **ProjectComment** wiki!
+
+ > When the World has Twitter why cant India have a "COMMENT" .Let the India rule the Industry through "COMMENT" Social Networking Application. COMMENT Project came up with a Slap to Foreign Applications(Twitter) . Twitter Ignored India in all terms through Anti-India Stand and Ignoring the Indian Timezone.Many of them complained to include Indian Timezone and its been Trending for some days but Twitter ignored it and made their Stand.India has about 34 million Twitter users in India . we Indians being ignored why can't we have an Application which does the same thing here.India Emerging as Global Leader.We wont Let India down in any hands.So we came up with the Project "COMMENT"an Social Networking Application.
+
+>  COMMENT is a platform to express one's Opinions ,thoughts, concern and flaws. we urge everyone to "Express what you know-what you hear and what you see". let the world know you.one can like your comment,share on their timeline and Re-comment their views .   
